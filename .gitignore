@@ -1,0 +1,25 @@
+# php
+/vendor/
+/composer.phar
+/composer.lock
+
+# yii
+/runtime/*
+!/runtime/.gitignore
+/web/assets/*
+!/web/assets/.gitignore
+
+# ide
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# os
+.DS_Store
+Thumbs.db
+
+# tests
+/tests/_output/*
+!/tests/_output/.gitignore
